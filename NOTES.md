@@ -1,6 +1,9 @@
-Bomber '85 TV 1.0.2
+Bomber '85 TV 1.0.2: games that wait for you.
 
-- If someone pressed Home on the TV during a game, and the game was then ended from a phone, the music could start over whatever the TV was showing. It now stays quiet until the game is back on screen.
-- Leaving a game the moment it started could bring the title tune back too quiet. It now comes back at full volume.
+- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the bombs wait until you carry on.
+
+Everything saved on the TV stays when you update.
 
 Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/bomber85tv/
