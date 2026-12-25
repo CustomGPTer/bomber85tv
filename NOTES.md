@@ -1,6 +1,6 @@
-Bomber '85 TV 1.0.4: games that wait for you.
+Bomber '85 TV 1.0.5: phones stay awake during a game.
 
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the bombs wait until you carry on.
+- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
 
 Everything saved on the TV stays when you update.
 
