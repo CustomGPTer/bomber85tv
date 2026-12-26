@@ -1,9 +1,7 @@
-Bomber '85 TV 1.0.5: phones stay awake during a game.
+Bomber '85 TV 1.0.6
 
-- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Bomber '85 TV follows your TV's language, or pick one in Settings > Language. The pages on your phones change with it.
 
-Everything saved on the TV stays when you update.
-
-Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
-
-Details and downloads: https://torusapps.com/bomber85tv/
+Nothing else has changed. Install over your current Bomber '85 TV to keep everything.
